@@ -1,0 +1,131 @@
+.pageHeader {
+  margin-bottom: var(--spacing-8);
+}
+
+.title {
+  font-size: var(--font-size-3xl);
+  color: var(--color-brand-primary);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--spacing-2);
+}
+
+.subtitle {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+}
+
+.clubsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: var(--spacing-6);
+}
+
+.clubCard {
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-6);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.clubCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.clubHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  margin-bottom: var(--spacing-4);
+}
+
+.logoPlaceholder {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: white;
+}
+
+.logoPlaceholder[data-category="Technology"] { background-color: var(--category-tech); }
+.logoPlaceholder[data-category="Science"] { background-color: var(--category-science); }
+.logoPlaceholder[data-category="Literary"] { background-color: var(--category-literary); }
+.logoPlaceholder[data-category="Cultural"] { background-color: var(--category-cultural); }
+.logoPlaceholder[data-category="Sports"] { background-color: var(--category-sports); }
+.logoPlaceholder[data-category="Music"] { background-color: var(--category-music); }
+.logoPlaceholder[data-category="Dance"] { background-color: var(--category-dance); }
+
+.clubTitleInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.clubName {
+  font-size: var(--font-size-xl);
+  color: var(--color-brand-primary);
+  margin: 0;
+}
+
+.categoryBadge {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  align-self: flex-start;
+}
+
+.categoryBadge[data-category="Technology"] { background-color: rgba(59, 130, 246, 0.1); color: var(--category-tech); }
+.categoryBadge[data-category="Science"] { background-color: rgba(79, 70, 229, 0.1); color: var(--category-science); }
+.categoryBadge[data-category="Literary"] { background-color: rgba(159, 18, 57, 0.1); color: var(--category-literary); }
+.categoryBadge[data-category="Cultural"] { background-color: rgba(249, 115, 22, 0.1); color: var(--category-cultural); }
+.categoryBadge[data-category="Sports"] { background-color: rgba(5, 150, 105, 0.1); color: var(--category-sports); }
+.categoryBadge[data-category="Music"] { background-color: rgba(139, 92, 246, 0.1); color: var(--category-music); }
+.categoryBadge[data-category="Dance"] { background-color: rgba(236, 72, 153, 0.1); color: var(--category-dance); }
+
+.clubDescription {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--spacing-6);
+  flex: 1;
+}
+
+.clubStats {
+  display: flex;
+  gap: var(--spacing-4);
+  margin-bottom: var(--spacing-6);
+  padding-bottom: var(--spacing-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+}
+
+.viewButton {
+  width: 100%;
+  padding: var(--spacing-3);
+  background-color: var(--color-bg-subtle);
+  color: var(--color-brand-primary);
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.2s;
+}
+
+.viewButton:hover {
+  background-color: var(--color-bg-hover);
+}

@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Colors */
+  --color-bg-main: #fcfcfc;
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #f5f5f5;
+  --color-bg-hover: #f0f0f0;
+
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #525252;
+  --color-text-muted: #737373;
+  
+  --color-border: #e5e5e5;
+  --color-border-hover: #d4d4d4;
+
+  --color-brand-primary: #1e293b; /* Deep Navy */
+  --color-brand-secondary: #334155;
+  --color-brand-accent: #f59e0b; /* Amber/Orange */
+
+  /* Semantic Colors */
+  --color-success: #10b981; /* Muted Green */
+  --color-success-bg: #d1fae5;
+  --color-danger: #ef4444; /* Muted Red */
+  --color-danger-bg: #fee2e2;
+  --color-warning: #f59e0b;
+  --color-warning-bg: #fef3c7;
+
+  /* Category Accents */
+  --category-tech: #3b82f6; /* Blue */
+  --category-cultural: #f97316; /* Orange */
+  --category-literary: #9f1239; /* Burgundy/Plum */
+  --category-science: #4f46e5; /* Indigo */
+  --category-sports: #059669; /* Green */
+  --category-music: #8b5cf6; /* Violet */
+  --category-dance: #ec4899; /* Pink */
+
+  /* Typography */
+  --font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-10: 2.5rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+
+  /* Borders & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+  
+  /* Layout */
+  --container-max-width: 1200px;
+  --sidebar-width: 240px;
+}

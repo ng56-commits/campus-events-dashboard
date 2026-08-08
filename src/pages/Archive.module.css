@@ -1,0 +1,145 @@
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--spacing-12);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--spacing-6);
+}
+
+.title {
+  font-size: var(--font-size-4xl);
+  color: var(--color-brand-primary);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--spacing-2);
+}
+
+.subtitle {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+}
+
+.yearSelector {
+  display: flex;
+  gap: var(--spacing-2);
+}
+
+.yearBtn, .yearBtnActive {
+  padding: var(--spacing-2) var(--spacing-4);
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+  letter-spacing: 0.05em;
+}
+
+.yearBtn {
+  color: var(--color-text-muted);
+}
+
+.yearBtn:hover {
+  color: var(--color-brand-primary);
+  background-color: var(--color-bg-hover);
+}
+
+.yearBtnActive {
+  background-color: var(--color-brand-primary);
+  color: white;
+}
+
+.archiveContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+}
+
+.clubSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.clubHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  margin-bottom: var(--spacing-6);
+}
+
+.clubLine {
+  height: 2px;
+  width: 40px;
+}
+
+.clubLine[data-category="Technology"] { background-color: var(--category-tech); }
+.clubLine[data-category="Literary"] { background-color: var(--category-literary); }
+.clubLine[data-category="Science"] { background-color: var(--category-science); }
+
+.clubTitle {
+  font-size: var(--font-size-2xl);
+  color: var(--color-text-primary);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.winnersGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: var(--spacing-6);
+}
+
+.winnerCard {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-6);
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-6);
+  border-radius: var(--radius-lg);
+  transition: transform 0.2s;
+}
+
+.winnerCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-border-hover);
+}
+
+.winnerIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.winnerIcon[data-category="Technology"] { background-color: var(--category-tech); }
+.winnerIcon[data-category="Literary"] { background-color: var(--category-literary); }
+.winnerIcon[data-category="Science"] { background-color: var(--category-science); }
+
+.winnerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.eventName {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.winnerName {
+  font-size: var(--font-size-xl);
+  color: var(--color-brand-primary);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.winnerType {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
