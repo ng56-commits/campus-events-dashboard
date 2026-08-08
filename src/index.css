@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-paper text-ink font-body;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(43,36,32,0.06) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* Ticket-stub signature: dashed perforation divider between event info and the date stub */
+.stub-card {
+  position: relative;
+  clip-path: polygon(
+    0 0, 100% 0, 100% 100%, 0 100%
+  );
+}
+
+.stub-perforation {
+  border-left: 2px dashed rgba(43, 36, 32, 0.2);
+}
+
+.stub-perforation::before,
+.stub-perforation::after {
+  content: '';
+  position: absolute;
+  left: -7px;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #F3EAD9;
+  border: 2px dashed rgba(43, 36, 32, 0.2);
+}
+.stub-perforation::before { top: -7px; }
+.stub-perforation::after { bottom: -7px; }
+
+/* focus visibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #1F3A5F;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
